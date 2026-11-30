@@ -1,0 +1,8 @@
+{
+  "vendor": "HPE",
+  "model": "3PAR 9450",
+  "health": "warning",
+  "hardware": [{"id": "ctrl-0", "name": "Controller 0", "status": "OK"}],
+  "volumes": [{"id": "vol-1", "name": "Volume 1", "status": "degraded", "message": "copy is rebuilding"}],
+  "alerts": [{"id": "alert-1", "name": "Alert 1", "status": "warning", "message": "non-critical alert"}]
+}

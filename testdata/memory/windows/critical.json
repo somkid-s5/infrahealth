@@ -1,0 +1,11 @@
+{
+  "total": 33554432,
+  "free": 851968,
+  "available_bytes": 1879048192,
+  "free_bytes": 891289600,
+  "hostname": "APP-SRV-02",
+  "os_caption": "Microsoft Windows Server 2019 Standard",
+  "os_version": "10.0.17763",
+  "os_build": "17763",
+  "architecture": "64-bit"
+}

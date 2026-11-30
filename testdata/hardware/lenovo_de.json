@@ -1,0 +1,11 @@
+{
+  "vendor": "Lenovo",
+  "model": "ThinkSystem DE6000H",
+  "serialNumber": "SANITIZED-DE-001",
+  "firmware": "11.70.3",
+  "health": "optimal",
+  "controllers": [{"id": "A", "name": "Controller A", "status": "optimal"}, {"id": "B", "name": "Controller B", "status": "optimal"}],
+  "pools": [{"id": "pool-1", "name": "Pool 1", "status": "optimal"}],
+  "volumes": [{"id": "vol-1", "name": "Volume 1", "status": "optimal"}],
+  "drives": [{"id": "drive-1", "name": "Drive 1", "status": "optimal"}]
+}

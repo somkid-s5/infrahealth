@@ -1,0 +1,2 @@
+"showrepl_COLUMNS","Source DSA","Source DSA Site","Destination DSA","Destination DSA Site","Naming Context","Number of Failures","Last Failure Time","Last Success Time","Last Failure Status"
+"showrepl_INFO","dc02.example.test","SITE-B","dc01.example.test","SITE-A","DC=example,DC=test","0","0","2026-09-16 06:00:00","0"

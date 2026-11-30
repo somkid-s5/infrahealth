@@ -1,0 +1,40 @@
+{
+  "Domain": {
+    "DNSRoot": "example.test",
+    "ForestName": "example.test",
+    "DomainMode": "Windows2016Domain",
+    "ForestMode": "Windows2016Forest",
+    "PDCEmulator": "dc01.example.test",
+    "RIDMaster": "dc01.example.test",
+    "InfrastructureMaster": "dc02.example.test",
+    "SchemaMaster": "dc01.example.test",
+    "DomainNamingMaster": "dc01.example.test",
+    "Sites": ["SITE-A", "SITE-B"]
+  },
+  "Controllers": [
+    {
+      "HostName": "dc02.example.test",
+      "IPv4Address": "192.0.2.21",
+      "Site": "SITE-B",
+      "IsGlobalCatalog": true,
+      "Enabled": true,
+      "OperatingSystem": "Windows Server 2022",
+      "OperatingSystemVersion": "10.0.20348",
+      "ComputerObjectDN": "CN=DC02,OU=Domain Controllers,DC=example,DC=test"
+    },
+    {
+      "HostName": "dc01.example.test",
+      "IPv4Address": "192.0.2.20",
+      "Site": "SITE-A",
+      "IsGlobalCatalog": true,
+      "Enabled": true,
+      "OperatingSystem": "Windows Server 2022",
+      "OperatingSystemVersion": "10.0.20348",
+      "ComputerObjectDN": "CN=DC01,OU=Domain Controllers,DC=example,DC=test"
+    },
+    {
+      "HostName": "disabled.example.test",
+      "Enabled": false
+    }
+  ]
+}

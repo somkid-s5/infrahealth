@@ -1,0 +1,2 @@
+"showrepl_COLUMNS","Source DSA","Destination DSA","Naming Context","Number of Failures","Last Success Time"
+"showrepl_INFO","dc02.example.test","dc01.example.test","DC=example,DC=test","not-a-number","not-a-time"

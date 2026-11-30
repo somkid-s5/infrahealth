@@ -1,0 +1,8 @@
+{
+  "weblogic_healthy.json": {
+    "status": "OK",
+    "runtime": "osb_server1",
+    "state": "RUNNING",
+    "health": "HEALTH_OK"
+  }
+}

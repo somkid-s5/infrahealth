@@ -1,0 +1,7 @@
+{
+  "vendor": "Lenovo",
+  "model": "Legacy Storage",
+  "apiVersion": "unsupported",
+  "status": "unsupported",
+  "message": "The installed firmware does not expose the reviewed health API"
+}

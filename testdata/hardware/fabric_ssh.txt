@@ -1,0 +1,10 @@
+Fabric OS: v9.1.1
+Chassis Name: SANITIZED-CHASSIS
+switchName: SANITIZED-SWITCH-01
+switchState: Online
+Fabric state: Online
+Port 0/1: Online
+Port 0/2: Online
+Fan 1: OK
+Temperature 1: OK
+Power Supply 1: OK

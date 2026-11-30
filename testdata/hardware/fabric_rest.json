@@ -1,0 +1,9 @@
+{
+  "name": "SANITIZED-SWITCH-01",
+  "fabric_os": "v9.1.1",
+  "status": "online",
+  "switch": {"name": "SANITIZED-SWITCH-01", "state": "online", "health": "OK"},
+  "fabric": {"name": "SANITIZED-FABRIC", "state": "online", "health": "OK"},
+  "ports": [{"name": "0/1", "state": "online", "health": "OK"}, {"name": "0/2", "state": "online", "health": "OK"}],
+  "environment": {"fans": [{"name": "Fan 1", "health": "OK"}], "temperatures": [{"name": "Temp 1", "health": "OK"}], "power": [{"name": "PS 1", "health": "OK"}]}
+}

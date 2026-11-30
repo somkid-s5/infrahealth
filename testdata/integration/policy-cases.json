@@ -1,0 +1,19 @@
+{
+  "http": [
+    {"method": "GET", "path": "/health", "kind": "read", "allowed": true},
+    {"method": "POST", "path": "/session", "kind": "authentication", "reviewID": "auth-session-v1", "allowed": true},
+    {"method": "POST", "path": "/health", "kind": "read", "allowed": false},
+    {"method": "DELETE", "path": "/health", "kind": "read", "allowed": false}
+  ],
+  "sql": [
+    {"statement": "SELECT status FROM v$instance", "allowed": true},
+    {"statement": "UPDATE health_targets SET status = 'OK'", "allowed": false},
+    {"statement": "SELECT 1; DELETE FROM health_targets", "allowed": false}
+  ],
+  "sftp": [
+    {"operation": "list", "allowed": true},
+    {"operation": "read", "allowed": true},
+    {"operation": "write", "allowed": false},
+    {"operation": "remove", "allowed": false}
+  ]
+}

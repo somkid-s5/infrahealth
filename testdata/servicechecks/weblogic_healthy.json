@@ -1,0 +1,6 @@
+{
+  "items": [
+    {"name": "osb_server1", "state": "RUNNING", "healthState": {"state": "HEALTH_OK"}},
+    {"name": "osb_server2", "state": "SHUTDOWN", "healthState": {"state": "HEALTH_WARN"}}
+  ]
+}

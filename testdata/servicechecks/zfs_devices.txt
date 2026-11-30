@@ -1,0 +1,9 @@
+  pool: servicepool
+ state: ONLINE
+config:
+
+        NAME                         STATE     READ WRITE CKSUM
+        servicepool                      ONLINE       0     0     0
+          mirror-0                   ONLINE       0     0     0
+            /dev/sda                 ONLINE       0     0     0
+            /dev/sdb                 ONLINE       0     0     0

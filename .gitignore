@@ -1,0 +1,13 @@
+/.tooling/
+/dist/
+/frontend/dist/
+/frontend/node_modules/
+/frontend/test-results/
+/frontend/playwright-report/
+/build/host/frontend/dist/*
+!/build/host/frontend/dist/.keep
+/cmd/infrahealth/*.syso
+*.db
+*.db-shm
+*.db-wal
+*.log

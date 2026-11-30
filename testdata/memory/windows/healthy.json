@@ -1,0 +1,11 @@
+{
+  "total": 16777216,
+  "free": 4194304,
+  "available_bytes": 12884901888,
+  "free_bytes": 8589934592,
+  "hostname": "WEB-01",
+  "os_caption": "Microsoft Windows Server 2019 Standard",
+  "os_version": "10.0.17763",
+  "os_build": "17763",
+  "architecture": "64-bit"
+}

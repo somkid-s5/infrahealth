@@ -1,0 +1,12 @@
+{
+  "vendor": "HPE",
+  "model": "Primera A670",
+  "serialNumber": "SANITIZED-PRIMERA-001",
+  "firmware": "4.6.0",
+  "health": "OK",
+  "hardware": [{"id": "ctrl-0", "name": "Controller 0", "status": "OK"}, {"id": "shelf-0", "name": "Drive Shelf 0", "status": "OK"}],
+  "ports": [{"id": "port-1", "name": "Port 1", "status": "OK"}],
+  "volumes": [{"id": "vol-1", "name": "Volume 1", "status": "OK"}],
+  "cpgs": [{"id": "cpg-1", "name": "CPG 1", "status": "OK"}],
+  "alerts": []
+}

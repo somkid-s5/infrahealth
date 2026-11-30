@@ -1,0 +1,13 @@
+{
+  "Manufacturer": "Oracle",
+  "Model": "SPARC T8",
+  "SerialNumber": "SANITIZED-ILOM-001",
+  "FirmwareVersion": "5.1.0",
+  "Status": {"Health": "OK", "State": "Enabled"},
+  "Processors": [{"Name": "CPU 0", "Status": {"Health": "OK"}}],
+  "Memory": [{"Name": "DIMM 0", "Status": {"Health": "OK"}}],
+  "Power": [{"Name": "PSU 0", "Status": {"Health": "OK"}}],
+  "Fans": [{"Name": "Fan 0", "Status": {"Health": "OK"}}],
+  "Temperatures": [{"Name": "Inlet", "Status": {"Health": "OK"}}],
+  "Storage": [{"Name": "Disk 0", "Status": {"Health": "OK"}}]
+}

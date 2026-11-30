@@ -1,0 +1,25 @@
+{
+  "run": {
+    "id": "run-fixture-2026-09-16-0914",
+    "scope": "ALL",
+    "state": "COMPLETED",
+    "startedAt": "2026-09-16T02:14:00Z",
+    "completedAt": "2026-09-16T02:15:48Z",
+    "overallStatus": "CRITICAL",
+    "targetIDs": ["ad-01", "hw-01", "mem-01", "ora-01", "service-01"]
+  },
+  "targets": [
+    {"id": "ad-01", "name": "Domain Controller 01", "checkerKey": "active-directory", "endpoint": "dc-01.example.test", "enabled": true, "transport": {"verifyTLS": true}},
+    {"id": "hw-01", "name": "Hardware Controller 01", "checkerKey": "hardware.management", "endpoint": "https://192.0.2.40", "enabled": true, "transport": {"verifyTLS": true}},
+    {"id": "mem-01", "name": "Application Linux 01", "checkerKey": "server.memory", "endpoint": "192.0.2.20", "enabled": true, "transport": {"verifyTLS": true}},
+    {"id": "ora-01", "name": "Oracle Primary", "checkerKey": "oracle.database", "endpoint": "192.0.2.30:1521", "enabled": true, "transport": {"verifyTLS": true}},
+    {"id": "service-01", "name": "Service API Runtime", "checkerKey": "service-checks", "endpoint": "https://192.0.2.50", "enabled": true, "transport": {"verifyTLS": true}}
+  ],
+  "results": [
+    {"schemaVersion": 1, "checkerVersion": "ad/1", "runID": "run-fixture-2026-09-16-0914", "targetID": "ad-01", "checkerKey": "active-directory", "status": "OK", "startedAt": "2026-09-16T02:14:03Z", "completedAt": "2026-09-16T02:14:20Z", "durationMillis": 17000, "summary": "Domain services and replication are healthy", "collectionMethod": "Windows-native read-only probes", "partial": false},
+    {"schemaVersion": 1, "checkerVersion": "hardware/1", "runID": "run-fixture-2026-09-16-0914", "targetID": "hw-01", "checkerKey": "hardware.management", "status": "WARNING", "startedAt": "2026-09-16T02:14:05Z", "completedAt": "2026-09-16T02:14:33Z", "durationMillis": 28000, "summary": "One storage component needs attention", "findings": [{"code": "storage.degraded", "title": "Storage degraded", "detail": "A redundant component is degraded", "severity": "WARNING"}], "measurements": [{"name": "components", "value": 12, "unit": "count"}], "collectionMethod": "Reviewed Redfish read endpoints", "partial": false},
+    {"schemaVersion": 1, "checkerVersion": "memory/1", "runID": "run-fixture-2026-09-16-0914", "targetID": "mem-01", "checkerKey": "server.memory", "status": "OK", "startedAt": "2026-09-16T02:14:07Z", "completedAt": "2026-09-16T02:14:12Z", "durationMillis": 5000, "summary": "Available memory 48.0%", "measurements": [{"name": "available_percent", "value": 48, "unit": "%"}], "collectionMethod": "Fixed read-only SSH command", "partial": false},
+    {"schemaVersion": 1, "checkerVersion": "oracle/1", "runID": "run-fixture-2026-09-16-0914", "targetID": "ora-01", "checkerKey": "oracle.database", "status": "CRITICAL", "startedAt": "2026-09-16T02:14:02Z", "completedAt": "2026-09-16T02:15:30Z", "durationMillis": 88000, "summary": "One database probe could not establish a safe conclusion", "findings": [{"code": "listener.unavailable", "title": "Listener unavailable", "detail": "Read-only listener probe failed", "severity": "CRITICAL"}], "collectionMethod": "Compiled SELECT-only catalog", "partial": true},
+    {"schemaVersion": 1, "checkerVersion": "service-checks/1", "runID": "run-fixture-2026-09-16-0914", "targetID": "service-01", "checkerKey": "service-checks", "status": "UNKNOWN", "startedAt": "2026-09-16T02:14:10Z", "completedAt": "2026-09-16T02:15:45Z", "durationMillis": 95000, "summary": "Bank API payload was incomplete", "findings": [{"code": "bank.missing-data-record", "title": "D Record missing", "detail": "No data record was observed", "severity": "UNKNOWN"}], "collectionMethod": "GET and read-only SFTP listing", "partial": true}
+  ]
+}

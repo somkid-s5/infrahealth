@@ -1,0 +1,9 @@
+{
+  "name": "cluster-sanitized",
+  "version": {"full": "NetApp Release 9.8.0"},
+  "health": "warning",
+  "nodes": {"records": [{"name": "node-01", "state": "online", "health": "ok"}, {"name": "node-02", "state": "degraded", "health": "warning"}]},
+  "aggregates": {"records": [{"name": "aggr0", "state": "online", "health": "ok"}, {"name": "aggr1", "state": "degraded", "health": "warning"}]},
+  "volumes": {"records": [{"name": "data01", "state": "online", "health": "ok"}]},
+  "disks": {"records": [{"name": "1.0.0", "state": "failed", "health": "critical"}]}
+}

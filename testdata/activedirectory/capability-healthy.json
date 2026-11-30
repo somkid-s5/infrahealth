@@ -1,0 +1,8 @@
+{
+  "domain_joined": true,
+  "domain": "example.test",
+  "powershell_available": true,
+  "active_directory_module_available": true,
+  "repadmin_available": true,
+  "permission_ready": true
+}

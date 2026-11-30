@@ -1,0 +1,8 @@
+{
+  "domain_joined": false,
+  "domain": "WORKGROUP",
+  "powershell_available": true,
+  "active_directory_module_available": false,
+  "repadmin_available": false,
+  "permission_ready": false
+}

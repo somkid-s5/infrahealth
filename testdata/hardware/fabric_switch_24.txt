@@ -1,0 +1,37 @@
+switchName: SAN-FIXTURE
+switchType:	170.5
+switchState:	Online   
+switchMode:	Native
+switchRole:	Principal
+switchDomain:	1
+switchId:	fffc01
+switchWwn:	10:00:00:00:00:00:00:01
+zoning: ON (fixture_cfg)
+switchBeacon:	OFF
+HIF Mode:	OFF
+Index Port Address  Media Speed   State       Proto
+==================================================
+   0   0   010000   --    N32	  No_Module   FC  (No Ports on Demand license) Disabled
+   1   1   010100   id    N32	  Online      FC  F-Port  10:00:00:00:00:00:00:01 
+   2   2   010200   id    N32	  Online      FC  F-Port  10:00:00:00:00:00:00:01 
+   3   3   010300   id    N32	  Online      FC  F-Port  10:00:00:00:00:00:00:01 
+   4   4   010400   id    N32	  Online      FC  F-Port  10:00:00:00:00:00:00:01 
+   5   5   010500   id    N32	  Online      FC  F-Port  10:00:00:00:00:00:00:01 
+   6   6   010600   id    N32	  Online      FC  F-Port  10:00:00:00:00:00:00:01 
+   7   7   010700   id    N32	  Online      FC  F-Port  10:00:00:00:00:00:00:01 
+   8   8   010800   id    N32	  Online      FC  F-Port  10:00:00:00:00:00:00:01 
+   9   9   010900   id    N32	  No_Sync     FC  (No Ports on Demand license) Disabled
+  10  10   010a00   id    N32	  No_Light    FC  (No Ports on Demand license) Disabled
+  11  11   010b00   id    N32	  No_Light    FC  (No Ports on Demand license) Disabled
+  12  12   010c00   id    N32	  No_Light    FC  (No Ports on Demand license) Disabled
+  13  13   010d00   --    N32	  No_Module   FC  (No Ports on Demand license) Disabled
+  14  14   010e00   --    N32	  No_Module   FC  (No Ports on Demand license) Disabled
+  15  15   010f00   --    N32	  No_Module   FC  (No Ports on Demand license) Disabled
+  16  16   011000   --    N32	  No_Module   FC  (No Ports on Demand license) Disabled
+  17  17   011100   --    N32	  No_Module   FC  (No Ports on Demand license) Disabled
+  18  18   011200   --    N32	  No_Module   FC  (No Ports on Demand license) Disabled
+  19  19   011300   --    N32	  No_Module   FC  (No Ports on Demand license) Disabled
+  20  20   011400   --    N32	  No_Module   FC  (No Ports on Demand license) Disabled
+  21  21   011500   --    N32	  No_Module   FC  (No Ports on Demand license) Disabled
+  22  22   011600   --    N32	  No_Module   FC  (No Ports on Demand license) Disabled
+  23  23   011700   --    N32	  No_Module   FC  (No Ports on Demand license) Disabled

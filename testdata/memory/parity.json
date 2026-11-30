@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "checker": "server-memory",
+  "thresholds": {
+    "warning_available_percent": 25,
+    "critical_available_percent": 10
+  },
+  "cases": [
+    {"fixture": "windows/healthy.json", "platform": "windows", "expected_status": "OK"},
+    {"fixture": "windows/warning.json", "platform": "windows", "expected_status": "WARNING"},
+    {"fixture": "windows/critical.json", "platform": "windows", "expected_status": "CRITICAL"},
+    {"fixture": "linux/healthy-free-b.txt", "platform": "linux", "expected_status": "OK"},
+    {"fixture": "linux/warning-free-b.txt", "platform": "linux", "expected_status": "WARNING"},
+    {"fixture": "linux/critical-free-b.txt", "platform": "linux", "expected_status": "CRITICAL"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "RedfishVersion": "1.6.0",
+  "Manufacturer": "HPE",
+  "Model": "ProLiant",
+  "Systems": {"Members": [{"Id": "1", "Name": "System", "Status": {"Health": "OK"}}]}
+}

@@ -1,0 +1,10 @@
+{
+  "vendor": "Lenovo",
+  "productName": "ThinkSystem DM5000H",
+  "serialNumber": "SANITIZED-TS-001",
+  "version": "11.80",
+  "status": "degraded",
+  "controllers": [{"id": "node-a", "name": "Controller A", "state": "online", "health": "ok"}, {"id": "node-b", "name": "Controller B", "state": "degraded", "health": "warning"}],
+  "pools": [{"id": "pool-1", "name": "Pool 1", "state": "online", "health": "ok"}],
+  "volumes": [{"id": "vol-1", "name": "Volume 1", "state": "online", "health": "ok"}]
+}

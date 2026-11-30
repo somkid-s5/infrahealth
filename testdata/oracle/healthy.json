@@ -1,0 +1,22 @@
+{
+  "name": "healthy",
+  "queries": {
+    "identity": [{"BANNER": "Oracle Database 19c Enterprise Edition"}],
+    "instance": [{"INSTANCE_NAME": "orcl1", "STATUS": "OPEN", "DATABASE_STATUS": "NORMAL", "HOST_NAME": "db01", "VERSION": "19.18.0.0.0"}],
+    "database": [{"NAME": "ORCL", "OPEN_MODE": "READ WRITE", "DATABASE_ROLE": "PRIMARY", "CDB": "YES"}],
+    "containers": [{"CON_ID": 2, "NAME": "APP", "OPEN_MODE": "READ WRITE", "RESTRICTED": "NO"}],
+    "tablespaces": [{"TABLESPACE_NAME": "USERS", "USED_PERCENT": 68.4, "STATUS": "ONLINE", "CONTENTS": "PERMANENT"}],
+    "fra": [{"NAME": "+RECO", "SPACE_LIMIT": 100000000, "SPACE_USED": 42100000, "SPACE_RECLAIMABLE": 1000000, "NUMBER_OF_FILES": 4}],
+    "accounts": [{"USERNAME": "APP_OWNER", "ACCOUNT_STATUS": "OPEN", "EXPIRY_DATE": "2026-12-31", "PROFILE": "APP_PROFILE"}]
+  },
+  "filesystem": {
+    "/u01": "Filesystem 1024-blocks Used Available Capacity Mounted on\n/dev/mapper/u01 1048576 524288 524288 50% /u01"
+  },
+  "expected": {
+    "status": "OK",
+    "databaseName": "ORCL",
+    "tablespaces": 1,
+    "fraPercent": 42.1,
+    "filesystems": 1
+  }
+}

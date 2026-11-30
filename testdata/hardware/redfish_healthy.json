@@ -1,0 +1,40 @@
+{
+  "RedfishVersion": "1.15.0",
+  "Manufacturer": "HPE",
+  "Model": "ProLiant DL380 Gen10",
+  "SerialNumber": "SANITIZED-SERIAL-001",
+  "Systems": {
+    "Members": [
+      {
+        "Id": "1",
+        "Name": "Server",
+        "Status": {"State": "Enabled", "Health": "OK", "HealthRollup": "OK"},
+        "Processors": {
+          "Members": [
+            {"Id": "CPU-1", "Name": "CPU 1", "Status": {"Health": "OK", "State": "Enabled"}},
+            {"Id": "CPU-2", "Name": "CPU 2", "Status": {"Health": "OK", "State": "Enabled"}}
+          ]
+        },
+        "Memory": {
+          "Members": [
+            {"Id": "DIMM-1", "Name": "DIMM 1", "Status": {"Health": "OK", "State": "Enabled"}},
+            {"Id": "DIMM-2", "Name": "DIMM 2", "Status": {"Health": "OK", "State": "Enabled"}}
+          ]
+        },
+        "Storage": {
+          "Members": [
+            {"Id": "RAID-1", "Name": "Smart Array", "Status": {"Health": "OK", "State": "Enabled"}}
+          ]
+        }
+      }
+    ]
+  },
+  "Chassis": {
+    "Id": "1",
+    "Name": "Chassis",
+    "Status": {"Health": "OK", "State": "Enabled"},
+    "Power": {"PowerSupplies": [{"Name": "PSU 1", "Status": {"Health": "OK"}}]},
+    "Thermal": {"Fans": [{"Name": "Fan 1", "Status": {"Health": "OK"}}], "Temperatures": [{"Name": "Inlet", "Status": {"Health": "OK"}}]}
+  },
+  "UpdateService": {"FirmwareInventory": [{"Id": "iLO", "Name": "iLO", "FirmwareVersion": "2.82", "Status": {"Health": "OK"}}]}
+}

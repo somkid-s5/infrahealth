@@ -1,0 +1,2 @@
+              total        used        free      shared  buff/cache   available
+Mem:     not-a-number
