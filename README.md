@@ -82,4 +82,14 @@ npm run check --prefix frontend
 
 ---
 
+## English Overview
+
+**InfraHealth** is a read-only Windows desktop operations workspace (`Go + Wails v2 + Svelte + SQLite`) designed for daily infrastructure health rounds.
+
+- **Scope & Safety:** Read-only checks across server memory (Windows/Linux via SSH), Active Directory (DC reachability, services, replication, DNS/time), Oracle Database (listener, instance, tablespace/OS storage), hardware controllers, and service checks (SSH, SFTP, HTTP API).
+- **Architecture:** Native Go backend (`internal/checker`, `internal/coordinator`, `internal/runner`, `internal/persistence`) embedded with a Svelte frontend via Wails v2, persisting encrypted target credentials and check history in local SQLite (`modernc.org/sqlite`).
+- **Verification & Demo:** [Interactive Browser Demo](https://somkid-s5.github.io/infrahealth-showcase/#demo) · [52s Walkthrough Video](https://somkid-s5.github.io/infrahealth-showcase/media/walkthrough.mp4) · [v1.1.4-preview Windows Release](https://github.com/somkid-s5/infrahealth/releases/tag/v1.1.4-preview).
+
+---
+
 <p align="center">สร้างมาเพื่อให้เริ่มวันทำงานด้วยภาพรวมที่ชัดเจนขึ้น 🌿</p>
