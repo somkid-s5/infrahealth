@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/images/readme-cover.png" alt="InfraHealth เริ่มเช้าด้วยภาพรวมสุขภาพระบบ" width="100%">
+  <img src="assets/readme/cover.svg" alt="InfraHealth เริ่มเช้าด้วยภาพรวมสุขภาพระบบ" width="100%">
 </p>
 
 <h1 align="center">InfraHealth</h1>
