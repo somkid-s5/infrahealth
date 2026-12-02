@@ -27,7 +27,7 @@
   <br><sub>หน้าภาพรวมแสดงผลจากข้อมูลสมมติ</sub>
 </p>
 
-## สิ่งที่ตรวจได้
+## Features — สิ่งที่ตรวจได้
 
 | ชุดตรวจ | ตัวอย่างข้อมูลที่ดูได้ |
 |:---|:---|
@@ -39,7 +39,7 @@
 
 ผลที่แสดงขึ้นอยู่กับการตั้งค่า สิทธิ์บัญชี และข้อมูลที่ระบบปลายทางเปิดให้ตรวจ
 
-## ดูแอปก่อนติดตั้ง
+## Product screenshots — ดูแอปก่อนติดตั้ง
 
 | ภาพรวม | ระบบ | ประวัติ |
 |:---:|:---:|:---:|
@@ -61,13 +61,13 @@
 
 > **สถานะรุ่นทดลอง:** ตัวติดตั้งยังไม่มีลายเซ็นดิจิทัลและยังไม่ได้ทดสอบติดตั้งบน Windows เครื่องใหม่ Windows อาจแสดงคำเตือนผู้เผยแพร่ไม่รู้จัก
 
-## ข้อมูลและการตั้งค่า
+## Data and safety — ข้อมูลและการตั้งค่า
 
 - แอปรุ่นสาธารณะเก็บการตั้งค่าและประวัติแยกไว้ในเครื่องของผู้ใช้
 - เพิ่มระบบและบัญชีของคุณเอง ไม่ต้องใช้ข้อมูลตั้งต้นจากองค์กรใด
 - การตรวจใช้สิทธิ์ของบัญชีที่คุณกำหนด จึงควรเลือกบัญชีแบบอ่านอย่างเดียวตามความเหมาะสม
 
-## สำหรับผู้พัฒนา
+## Local development — สำหรับผู้พัฒนา
 
 ซอร์สแอปใช้ Go และ Svelte เริ่มจากติดตั้ง Go ตามรุ่นที่ระบุใน `go.mod` และ Node.js แล้วติดตั้ง dependencies ของส่วนหน้าจอ
 
@@ -82,12 +82,12 @@ npm run check --prefix frontend
 
 ---
 
-## English Overview
+## English overview
 
 **InfraHealth** is a read-only Windows desktop operations workspace (`Go + Wails v2 + Svelte + SQLite`) designed for daily infrastructure health rounds.
 
 - **Scope & Safety:** Read-only checks across server memory (Windows/Linux via SSH), Active Directory (DC reachability, services, replication, DNS/time), Oracle Database (listener, instance, tablespace/OS storage), hardware controllers, and service checks (SSH, SFTP, HTTP API).
-- **Architecture:** Native Go backend (`internal/checker`, `internal/coordinator`, `internal/runner`, `internal/persistence`) embedded with a Svelte frontend via Wails v2, persisting encrypted target credentials and check history in local SQLite (`modernc.org/sqlite`).
+- **Tech stack & architecture:** Native Go backend (`internal/checker`, `internal/coordinator`, `internal/runner`, `internal/persistence`) embedded with a Svelte frontend via Wails v2, persisting encrypted target credentials and check history in local SQLite (`modernc.org/sqlite`).
 - **Verification & Demo:** [Interactive Browser Demo](https://somkid-s5.github.io/infrahealth-showcase/#demo) · [52s Walkthrough Video](https://somkid-s5.github.io/infrahealth-showcase/media/walkthrough.mp4) · [v1.1.4-preview Windows Release](https://github.com/somkid-s5/infrahealth/releases/tag/v1.1.4-preview).
 
 ---
